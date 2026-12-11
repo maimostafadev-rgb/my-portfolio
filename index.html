@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mai Mostafa | Front-End Developer</title>
+    <meta
+      name="description"
+      content="Mai Mostafa is a front-end developer building responsive websites and landing pages with HTML and CSS."
+    />
+    <meta name="author" content="Mai Mostafa" />
+    <meta property="og:title" content="Mai Mostafa | Front-End Developer" />
+    <meta
+      property="og:description"
+      content="Responsive front-end projects by Mai Mostafa."
+    />
+    <meta property="og:type" content="website" />
+    <!-- Set this to the deployed portfolio URL once the final Vercel domain is known. -->
+    <meta property="og:image" content="/images/mai.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Manrope: clean, modern font for all headings and body text -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating navigation -->
+    <header class="navbar">
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+      />
+      <label for="menu-toggle" class="menu-icon" aria-hidden="true"
+        ><span></span
+      ></label>
+      <a href="#home" class="nav-logo" aria-label="Mai Mostafa home">
+        <span>M</span><span>M</span>
+      </a>
+      <nav class="nav-inner">
+        <ul class="nav-links">
+          <li>
+            <a href="#home" class="nav-home" aria-label="Home">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"
+                />
+              </svg>
+            </a>
+          </li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero introduction -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="status"><i></i>Available for freelance projects</span>
+          <h1>Hi, I'm <span>Mai Mostafa</span></h1>
+          <p class="lead">
+            I design and build fast, good-looking websites that help small
+            businesses look trusted and get more customers.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#contact" class="btn">Start a project</a>
+            <a href="#work" class="btn btn-outline">See my work</a>
+          </div>
+
+          <div class="start">
+            <span>Where you can start</span>
+            <ul>
+              <li><a href="#work">Browse my work</a></li>
+              <li><a href="#services">See what I offer</a></li>
+              <li><a href="#about">Get to know me</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="images/mai.jpeg" alt="Portrait of Mai Mostafa" />
+          <span class="chip chip-1">Front-End Developer</span>
+          <span class="chip chip-2">Responsive Design</span>
+          <span class="chip chip-3">Cairo, Egypt</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite project preview marquee -->
+    <section class="marquee" aria-label="Selected websites">
+      <div class="marquee-track">
+        <!-- Project previews -->
+        <div class="marquee-group">
+          <img
+            src="images/yummy.png"
+            alt="Yummy restaurant website"
+            loading="lazy"
+          />
+          <img src="images/whahjstore.png" alt="Wahaj automotive website" />
+          <img src="images/ecommerce.png" alt="Ecommerce website project" />
+          <img
+            src="images/timezone.png"
+            alt="CSS Grid e-commerce watch store"
+          />
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <img src="images/yummy.png" alt="" />
+          <img src="images/whahjstore.png" alt="" />
+          <img src="images/ecommerce.png" alt="" />
+          <img src="images/timezone.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio overview -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>4</strong><span>Websites built</span></div>
+        <div class="stat">
+          <strong>100%</strong><span>Responsive layouts</span>
+        </div>
+        <div class="stat">
+          <strong>HTML + CSS</strong><span>Core skills</span>
+        </div>
+        <div class="stat">
+          <strong>Cairo</strong><span>Based in Egypt</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured projects -->
+    <section class="work" id="work">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Selected Work</span>
+          <h2>Websites I've built</h2>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <a
+              href="https://ecommerce-yummy.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-img"
+              aria-label="Open Yummy live website"
+            >
+              <img src="images/yummy.png" alt="Yummy restaurant website" />
+            </a>
+            <div class="work-links">
+              <a
+                href="https://ecommerce-yummy.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+              <a
+                href="https://github.com/maimostafadev-rgb/ecommerce-yummy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+            <div class="work-title">
+              <h3>Yummy</h3>
+              <span class="work-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="work-tags">
+              Restaurant website &middot; HTML &middot; CSS
+            </p>
+            <p class="work-goal">
+              Dropdown navigation and a Book a Table button built to turn
+              visitors into bookings.
+            </p>
+          </article>
+
+          <article class="work-card">
+            <a
+              href="https://wahaj-store-99.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-img"
+              aria-label="Open Wahaj live website"
+            >
+              <img
+                src="images/whahjstore.png"
+                alt="Wahaj automotive showcase website"
+                loading="lazy"
+              />
+            </a>
+            <div class="work-links">
+              <a
+                href="https://wahaj-store-99.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+              <a
+                href="https://github.com/maimostafadev-rgb/wahaj-store"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+            <div class="work-title">
+              <h3>Wahaj Store</h3>
+              <span class="work-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="work-tags">
+              Automotive showcase &middot; HTML &middot; CSS
+            </p>
+            <p class="work-goal">
+              A responsive Arabic automotive showcase with a clean,
+              product-focused layout.
+            </p>
+          </article>
+
+          <article class="work-card">
+            <a
+              href="https://ecommerce-css-grid-website.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-img"
+              aria-label="Open Ecommerce CSS Grid live website"
+            >
+              <img
+                src="images/timezone.png"
+                alt="E-commerce CSS Grid watch store"
+                loading="lazy"
+              />
+            </a>
+            <div class="work-links">
+              <a
+                href="https://ecommerce-css-grid-website.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+              <a
+                href="https://github.com/maimostafadev-rgb/Ecommerce-Css-Grid"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+            <div class="work-title">
+              <h3>E-commerce CSS Grid</h3>
+              <span class="work-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="work-tags">Watch store &middot; HTML &middot; CSS Grid</p>
+            <p class="work-goal">
+              A watch storefront built with responsive CSS Grid and focused
+              product galleries.
+            </p>
+          </article>
+
+          <article class="work-card">
+            <a
+              href="https://ecommerce-website-html-css-pi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="work-img"
+              aria-label="Open Ecommerce Website live website"
+            >
+              <img
+                src="images/ecommerce.png"
+                alt="Ecommerce Website HTML and CSS project"
+                loading="lazy"
+              />
+            </a>
+            <div class="work-links">
+              <a
+                href="https://ecommerce-website-html-css-pi.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live Demo</a
+              >
+              <a
+                href="https://github.com/maimostafadev-rgb/Ecommerce-Website-HTML-CSS"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </div>
+            <div class="work-title">
+              <h3>Ecommerce Website</h3>
+              <span class="work-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <p class="work-tags">Fashion store &middot; HTML &middot; CSS</p>
+            <p class="work-goal">
+              A responsive fashion storefront and product catalog built with
+              HTML and CSS.
+            </p>
+          </article>
+        </div>
+
+        <h3 class="all-work-head">All work</h3>
+
+        <ul class="all-work">
+          <li>
+            <a
+              href="https://ecommerce-yummy.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="aw-name">Yummy</span
+              ><span class="aw-tags">Restaurant &middot; Dropdown menus</span
+              ><span class="aw-arrow">&rarr;</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://wahaj-store-99.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="aw-name">Wahaj Store</span
+              ><span class="aw-tags"
+                >Automotive showcase &middot; Arabic layout</span
+              ><span class="aw-arrow">&rarr;</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://ecommerce-css-grid-website.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="aw-name">E-commerce CSS Grid</span
+              ><span class="aw-tags">Watch store &middot; CSS Grid</span
+              ><span class="aw-arrow">&rarr;</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://ecommerce-website-html-css-pi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="aw-name">Ecommerce Website</span
+              ><span class="aw-tags">Fashion store &middot; HTML &amp; CSS</span
+              ><span class="aw-arrow">&rarr;</span></a
+            >
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Available services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Services</span>
+          <h2>What I can build for you</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-num">01</span>
+            <h3>Landing Pages</h3>
+            <p>
+              A focused one-page site that explains your offer clearly and
+              pushes visitors to contact you.
+            </p>
+            <a href="#contact">Get a quote &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">02</span>
+            <h3>Business Websites</h3>
+            <p>
+              A complete multi-section site for your brand: services, gallery,
+              about and contact.
+            </p>
+            <a href="#contact">Get a quote &rarr;</a>
+          </article>
+
+          <article class="service-card">
+            <span class="service-num">03</span>
+            <h3>Responsive Redesign</h3>
+            <p>
+              I take your old website and make it clean, modern and perfect on
+              phones and tablets.
+            </p>
+            <a href="#contact">Get a quote &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working process -->
+    <section class="process">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Process</span>
+          <h2>How I work</h2>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>We talk</h3>
+            <p>
+              You tell me about your business and what you need. I ask questions
+              and agree on a clear plan.
+            </p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>I design and build</h3>
+            <p>
+              I build your site section by section and show you the progress so
+              you can give feedback.
+            </p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>We launch</h3>
+            <p>
+              I test it on phones and desktops, fix the details, then publish it
+              online.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Mai Mostafa -->
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="images/mai.jpeg" alt="Mai Mostafa front-end developer" />
+        </div>
+
+        <div class="about-text">
+          <span class="section-tag">About Me</span>
+          <h3>Hey, I'm Mai Mostafa.</h3>
+          <p>
+            I'm a front-end developer who loves turning ideas into simple, clean
+            websites that look great on every screen.I build clean, fast
+            websites with HTML and CSS that look good on every screen, in
+            English or Arabic. I focus on clear layouts and simple navigation so
+            your visitors know what to do next. You'll talk to me directly, and
+            I'll keep you updated at every step.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring design trends and finding ways to
+            make my work cleaner and more useful.
+          </p>
+
+          <ul class="chips">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Flexbox</li>
+            <li>CSS Grid</li>
+            <li>Responsive Design</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+
+          <ul class="about-info">
+            <li><strong>Email:</strong> mai.mostafa.dev@gmail.com</li>
+            <li><strong>Location:</strong> Cairo, Egypt</li>
+          </ul>
+          <a
+            href="https://github.com/maimostafadev-rgb"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >View GitHub</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Project call to action -->
+    <section class="cta">
+      <div class="container cta-box">
+        <h2>Have a website idea? Let's make it real.</h2>
+        <p>Tell me about your project and I'll reply with a clear plan.</p>
+        <a href="#contact" class="btn">Get a free quote</a>
+      </div>
+    </section>
+
+    <!-- Contact form and direct contact details -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Contact</span>
+          <h2>Let's work together</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Have a project in mind?</h3>
+            <p>Send me a message and I'll get back to you as soon as I can.</p>
+
+            <ul>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:mai.mostafa.dev@gmail.com"
+                  >mai.mostafa.dev@gmail.com</a
+                >
+              </li>
+              <li>
+                <span class="contact-label">WhatsApp</span>
+                <a
+                  href="https://wa.me/201124294904"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Chat with me</a
+                >
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <span>Cairo, Egypt</span>
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            action="https://formsubmit.co/mai.mostafa.dev@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_next" id="form-next" />
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your name" required />
+              <input
+                type="email"
+                name="email"
+                placeholder="Your email"
+                required
+              />
+            </div>
+            <input type="text" name="subject" placeholder="Subject" />
+            <textarea
+              name="message"
+              rows="6"
+              placeholder="Your message"
+              required
+            ></textarea>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-top">
+        <a
+          href="mailto:mai.mostafa.dev@gmail.com"
+          class="footer-link footer-contact"
+          >mai.mostafa.dev@gmail.com</a
+        >
+        <a
+          href="https://wa.me/201124294904"
+          class="footer-link footer-contact"
+          target="_blank"
+          rel="noopener noreferrer"
+          >WhatsApp</a
+        >
+
+        <ul class="footer-social">
+          <li>
+            <a
+              href="https://github.com/maimostafadev-rgb"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/mai-mostafa-7b7188422"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>
+            &copy; 2026 Mai Mostafa. All rights reserved. Front-End Developer
+            based in Cairo, Egypt.
+          </p>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link">Back to top</a></li>
+            <li>
+              <a
+                href="https://github.com/maimostafadev-rgb"
+                class="footer-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Close the mobile navigation after a section link is selected -->
+    <script>
+      const menuToggle = document.querySelector("#menu-toggle");
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuToggle.checked = false;
+        });
+      });
+
+      const formNext = document.querySelector("#form-next");
+      if (formNext) {
+        formNext.value = `${window.location.origin}${window.location.pathname}#contact`;
+      }
+    </script>
+  </body>
+</html>
