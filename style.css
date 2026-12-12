@@ -100,6 +100,7 @@ img {
   margin-bottom: 8px;
 }
 
+.section-head h1,
 .section-head h2 {
   font-size: 2.4rem;
   font-weight: 700;
@@ -1048,6 +1049,219 @@ img {
   gap: 18px;
 }
 
+/* ---------- Project case study ---------- */
+.project-hero {
+  padding: 130px 0 80px;
+  background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg) 100%);
+}
+
+.project-back {
+  display: inline-block;
+  margin-bottom: 36px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.project-back:hover {
+  color: var(--primary);
+}
+
+.project-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  align-items: end;
+  gap: 48px;
+  margin-bottom: 44px;
+}
+
+.project-intro h1 {
+  margin-bottom: 16px;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+.project-intro h1 span {
+  display: block;
+  color: var(--primary);
+}
+
+.project-intro > div > p,
+.project-story-copy p,
+.project-highlight-grid p,
+.project-next p {
+  color: var(--muted);
+}
+
+.project-intro > div > p {
+  max-width: 650px;
+  font-size: 1.08rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.project-facts {
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background-color: var(--surface);
+}
+
+.project-facts li {
+  display: grid;
+  gap: 2px;
+}
+
+.project-facts span {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.project-facts strong {
+  font-size: 0.95rem;
+}
+
+.project-cover {
+  display: block;
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(var(--primary-rgb), 0.12);
+}
+
+.project-story {
+  padding: 90px 0;
+  background-color: var(--surface);
+}
+
+.project-story-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
+}
+
+.project-story-grid h2,
+.project-next h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.25;
+}
+
+.project-story-copy {
+  display: grid;
+  gap: 18px;
+}
+
+.project-highlights {
+  padding: 90px 0;
+}
+
+.project-highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.project-highlight-grid article {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background-color: var(--surface);
+}
+
+.project-highlight-grid article > span {
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.project-highlight-grid h3 {
+  margin: 14px 0 8px;
+}
+
+.project-next {
+  padding: 72px 0;
+  background-color: var(--bg-soft);
+  text-align: center;
+}
+
+.project-next .project-actions {
+  justify-content: center;
+}
+
+.about-page {
+  padding-top: 130px;
+}
+
+.experience {
+  padding: 80px 0;
+  background-color: var(--surface);
+}
+
+.experience-inner {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 60px;
+}
+
+.experience-inner h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.25;
+}
+
+.experience-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background-color: var(--bg);
+}
+
+.experience-type {
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.experience-card h3 {
+  margin: 10px 0;
+}
+
+.experience-card p,
+.projects-intro,
+.contact-intro {
+  color: var(--muted);
+}
+
+.experience-card a {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.projects-intro,
+.contact-intro {
+  margin: 10px auto 0;
+  max-width: 650px;
+}
+
+.projects-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 60px;
+  text-align: center;
+}
+
 /* ---------- Tablet and mobile navigation ---------- */
 @media (max-width: 992px) {
   .nav-logo {
@@ -1175,9 +1389,20 @@ img {
   }
 
   .about-grid,
-  .contact-grid {
+  .contact-grid,
+  .project-story-grid,
+  .experience-inner {
     grid-template-columns: 1fr;
     gap: 56px;
+  }
+
+  .project-intro {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .project-facts {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .about-photo {
@@ -1187,7 +1412,8 @@ img {
 
   .work-grid,
   .services-grid,
-  .steps {
+  .steps,
+  .project-highlight-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1243,6 +1469,7 @@ img {
     margin-bottom: 40px;
   }
 
+  .section-head h1,
   .section-head h2 {
     font-size: 1.9rem;
   }
@@ -1294,6 +1521,11 @@ img {
     height: 210px;
   }
 
+  .about-page,
+  .contact-page,
+  .projects-page {
+    padding-top: 110px;
+  }
 }
 
 /* ---------- Small mobile adjustments ---------- */
